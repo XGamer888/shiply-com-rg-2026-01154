@@ -1,0 +1,47 @@
+{
+  "RL481528024461": {
+    "status": "Warten auf Zahlung",
+    "statusClass": "pending",
+    "sender": "Hans Grundei, Pflegler 4, 79576 Weil am Rhein, Deutschland",
+    "receiver": "Christoph Hofmann, Brunngasse 11, 4783 Wernstein am Inn, Österreich",
+    "price": "3.190,00 €",
+    "description": "Hersteller: Simson<br>Typ: S 51<br>Fahrgestelnummer: 6300848<br>Erstzulassung: 06/1990<br>KM laut Vorbesitzer: 6187 km<br>Leistung: 3 kW (4 PS)<br>Hubraum: 50 cm³<br>Farbe: Schwarzbraun<br><br>Das Motorrad ist voll funktionsfähig, kein Umfaller oder Unfall.<br>Alle Papiere und Schlüssel sind im Lieferumfang enthalten.",
+    "address": "Christoph Hofmann<br>Brunngasse 11<br>4783 Wernstein am Inn<br>Österreich<br>Telefon: +43 664 3504727",
+    "documents": [
+      {
+        "name": "Lieferschein",
+        "url": "docs/Lieferschein.pdf"
+      },
+      {
+        "name": "Kaufvertrag",
+        "url": "docs/Kaufvertrag.pdf"
+      },
+      {
+        "name": "Rechnung",
+        "url": "docs/Rechnung.pdf"
+      },
+      {
+        "name": "AGB",
+        "url": "docs/AGB.pdf"
+      }
+    ],
+    "orderDate": "03.12.2026",
+    "deliveryDate": "08.12.2026",
+    "pickup": {
+      "street": "",
+      "postal_code": "",
+      "city": "",
+      "country": "",
+      "lat": "",
+      "lng": ""
+    },
+    "delivery": {
+      "street": "",
+      "postal_code": "",
+      "city": "",
+      "country": "",
+      "lat": "",
+      "lng": ""
+    }
+  }
+}
